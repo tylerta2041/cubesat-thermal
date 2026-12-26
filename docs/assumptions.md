@@ -1,5 +1,11 @@
 # Assumptions
 
+**This is a running log, oldest first.** Early sections use old numbers and
+designs that I later replaced. The final design is at the bottom, under
+"FINAL DESIGN v3."
+
+## First model: one temperature
+
 - Whole satellite is one temperature (fixed in Phase 2)
 - Tumbling randomly, so sun area = total area / 4
 - Sun lies in the orbit plane (longest eclipse)

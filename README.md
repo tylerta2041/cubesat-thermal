@@ -24,6 +24,8 @@ In low Earth orbit, a satellite goes from direct sunlight to total darkness ever
 ## How to run it
 
 ```bash
+git clone https://github.com/tylerta2041/cubesat-thermal.git
+cd cubesat-thermal
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
