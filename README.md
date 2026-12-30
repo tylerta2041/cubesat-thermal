@@ -63,7 +63,3 @@ These are earlier steps, so some of them use older numbers.
 ## Limitations
 
 This is a simplified model that has not been tested against real hardware, and the design is not ready to fly. The report covers the assumptions in detail.
-
-## Acknowledgments
-
-I used Claude, an AI assistant, as a mentor for this project. It helped with code, checking my work, and editing the report.
